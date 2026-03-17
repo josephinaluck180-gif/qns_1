@@ -1,0 +1,14 @@
+# Variable Initialization
+total_price = 1200000  # RWF
+deposit = 300000       # RWF
+months = 6
+
+# Calculation of the Remaining Balance
+remaining_balance = total_price - deposit
+
+# Calculation of the Monthly Installment
+monthly_installment = remaining_balance / months
+
+# Output the results
+print(f"Remaining Balance: {remaining_balance} RWF")
+print(f"Monthly Installment: {monthly_installment} RWF")
